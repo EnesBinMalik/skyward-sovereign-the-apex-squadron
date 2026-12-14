@@ -102,7 +102,7 @@ Sayfanın başındaki kokpit karesi ile bu hangar karesi, oyunun iki farklı kat
 
 ---
 
-## 🕹️ Oynanış Döngüsü
+## 🎮 Oynanış Döngüsü
 
 ```
 Hangar Menüsü
@@ -129,7 +129,7 @@ Kariyer Kaydı (.enessky)  ──►  yeni rütbe / yeni uçak / yeni mühimmat
 
 ---
 
-## ✈️ Uçak Filosu
+## 🛫 Uçak Filosu
 
 Üç uçak da aynı fizik çekirdeğini kullanır; farkları yalnızca görsel model değil, doğrudan kütle, itki, kanat alanı, radar menzili ve stealth katsayısıdır.
 
@@ -170,7 +170,7 @@ Her pilon bağımsız yüklenir. Mühimmatın kütlesi uçağın toplam kütlesi
 
 ---
 
-## 🗺️ Harekat Bölgeleri ve Görevler
+## 🧭 Harekat Bölgeleri ve Görevler
 
 ### Bölgeler
 
@@ -301,7 +301,7 @@ Chaff ve flare stokları uçağa göre değişir (E-16: 30/30, E-15: 45/45, E-22
 
 ---
 
-## 🛩️ 3D Kokpit ve HUD
+## 📟 3D Kokpit ve HUD
 
 Kokpit, gerçek bir tıklanabilir katman olarak inşa edilir. `InteractiveCockpit_HUD` sınıfı; gövde geometrisini, şalterleri ve ekranları üretir, ardından her karede CanvasTexture'ları günceller.
 
@@ -384,7 +384,7 @@ Bütünlük özeti, çözülen verinin bozulup bozulmadığını doğrular; geç
 
 ---
 
-## 🏗️ Mimari ve Proje Yapısı
+## 🧱 Mimari ve Proje Yapısı
 
 | Dosya | Satır | Sorumluluk |
 | --- | ---: | --- |
@@ -423,7 +423,7 @@ FlightViewport3D  ──►  Three.js sahnesi (render)
 
 ---
 
-## 🛠️ Kurulum ve Geliştirme
+## 🔧 Kurulum ve Geliştirme
 
 ### Gereksinimler
 
@@ -465,7 +465,7 @@ npm run preview
 
 ---
 
-## ⌨️ Kontroller
+## ⌨ Kontroller
 
 ### Uçuş
 
@@ -532,7 +532,7 @@ Bu depo, yayın öncesi aşağıdaki kontrollerden geçirilmiştir:
 
 ---
 
-## 🗺️ Yol Haritası
+## 📍 Yol Haritası
 
 - [x] Aerodinamik fizik çekirdeği (kaldırma, sürüklenme, stall, G-LOC)
 - [x] 3 uçak, 6/8 pilon yüklemesi ve mühimmat ekonomisi
