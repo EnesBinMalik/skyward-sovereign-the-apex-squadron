@@ -1,0 +1,53 @@
+{
+  "name": "skyward-sovereign-the-apex-squadron",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SKYWARD SOVEREIGN: THE APEX SQUADRON — tarayıcıda çalışan 3D kokpit savaş uçağı simülasyonu ve filo komutanlığı oyunu.",
+  "author": "Enes Öztürk (E-Studios)",
+  "license": "MIT",
+  "homepage": "https://github.com/EnesBinMalik/skyward-sovereign-the-apex-squadron#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/EnesBinMalik/skyward-sovereign-the-apex-squadron.git"
+  },
+  "bugs": {
+    "url": "https://github.com/EnesBinMalik/skyward-sovereign-the-apex-squadron/issues"
+  },
+  "keywords": [
+    "threejs",
+    "webgl",
+    "flight-simulator",
+    "flight-combat",
+    "react",
+    "typescript",
+    "vite",
+    "tailwindcss",
+    "gamedev",
+    "browser-game",
+    "procedural-generation",
+    "cockpit-hud"
+  ],
+  "scripts": {
+    "dev": "vite --port=3000 --host=0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port=4173",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "lucide-react": "^0.546.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.1.1",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.0"
+  }
+}
